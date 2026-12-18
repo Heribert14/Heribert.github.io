@@ -1,14 +1,32 @@
-<!DOCTYPE html>
+     <!DOCTYPE html>
 <html lang="de">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
     <title>Heribert Poesie | Dichterarchiv</title>
+
     <meta name="description"
-          content="Heribert – Ein Archiv für Gedichte, Geschichten und philosophische Gedanken.">
+          content="Heribert Poesie – Gedichte, Geschichten,
+          Philosophie und Kunst.">
+
+    <!-- Kalligrafieschrift -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap"
+          rel="stylesheet">
 
     <style>
+
+        /* Allgemeine Gestaltung */
+
         * {
             box-sizing: border-box;
         }
@@ -24,26 +42,43 @@
             padding: 20px;
             line-height: 1.8;
             background: #f8f5f0;
-            color: #333;
+            color: #333333;
         }
+
+
+        /* Kopfbereich */
 
         header {
             text-align: center;
-            padding: 65px 20px 45px;
+            padding: 70px 20px 50px;
         }
 
-        header h1 {
-            font-size: 2.8rem;
+        .kuenstlername {
+            font-family: "Great Vibes", cursive;
+            font-size: 90px;
             font-weight: normal;
-            color: #493723;
-            margin-bottom: 10px;
+            color: #6b4e2e;
+            line-height: 1.3;
+            margin: 0;
+        }
+
+        .untertitel {
+            font-family: Georgia, serif;
+            font-size: 22px;
+            letter-spacing: 8px;
+            color: #59432d;
+            margin-top: 0;
         }
 
         .leitspruch {
             font-style: italic;
-            font-size: 1.2rem;
+            font-size: 19px;
             color: #765c40;
+            margin-top: 30px;
         }
+
+
+        /* Navigation */
 
         nav {
             display: flex;
@@ -51,7 +86,8 @@
             flex-wrap: wrap;
             gap: 12px 25px;
             padding: 20px 0;
-            margin-bottom: 35px;
+            margin-bottom: 40px;
+
             border-top: 1px solid #d9cbb8;
             border-bottom: 1px solid #d9cbb8;
         }
@@ -59,27 +95,32 @@
         nav a {
             text-decoration: none;
             color: #6b4e2e;
-            font-size: 1.05rem;
+            font-size: 17px;
         }
 
-        nav a:hover,
-        footer a:hover {
+        nav a:hover {
             color: #a17642;
             text-decoration: underline;
         }
 
+
+        /* Inhaltsbereiche */
+
         section {
-            background: #fff;
+            background: white;
             padding: 35px;
             margin: 25px 0;
-            border-radius: 6px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+
+            box-shadow:
+                0 2px 8px rgba(0,0,0,0.06);
         }
 
         h2 {
             color: #59432d;
-            font-size: 1.6rem;
+            font-size: 26px;
             font-weight: normal;
+
             border-bottom: 1px solid #e5dbce;
             padding-bottom: 12px;
         }
@@ -88,6 +129,13 @@
             color: #59432d;
             font-weight: normal;
         }
+
+        p {
+            margin-bottom: 18px;
+        }
+
+
+        /* Archiv */
 
         .archiv-eintrag {
             padding: 15px 0;
@@ -98,16 +146,26 @@
             border-bottom: none;
         }
 
-        .archiv-eintrag a,
+        .archiv-eintrag a {
+            color: #76512e;
+            text-decoration: none;
+        }
+
+        .archiv-eintrag a:hover {
+            text-decoration: underline;
+        }
+
         .weiterlesen {
             color: #76512e;
             text-decoration: none;
         }
 
-        .archiv-eintrag a:hover,
         .weiterlesen:hover {
             text-decoration: underline;
         }
+
+
+        /* Gedichte */
 
         .gedicht {
             font-style: italic;
@@ -117,18 +175,48 @@
             line-height: 2;
         }
 
-        .hinweis {
-            color: #777;
-            font-size: 0.95rem;
+
+        /* Bilder */
+
+        .kunstbild {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+            display: block;
+            margin: 20px auto;
         }
+
+        .bildbeschreibung {
+            text-align: center;
+            font-style: italic;
+            color: #777;
+        }
+
+
+        /* Kontakt */
+
+        #kontakt a {
+            color: #76512e;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        #kontakt a:hover {
+            text-decoration: underline;
+        }
+
+
+        /* Footer */
 
         footer {
             text-align: center;
             margin-top: 45px;
             padding: 25px 10px;
+
             border-top: 1px solid #d9cbb8;
+
             color: #777;
-            font-size: 0.9rem;
+            font-size: 14px;
         }
 
         footer a {
@@ -137,104 +225,165 @@
             margin: 0 8px;
         }
 
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+
+        /* Smartphone */
+
         @media (max-width: 600px) {
+
             body {
                 padding: 12px;
             }
 
             header {
-                padding: 35px 10px;
+                padding: 40px 10px;
             }
 
-            header h1 {
-                font-size: 2.2rem;
+            .kuenstlername {
+                font-size: 65px;
+            }
+
+            .untertitel {
+                font-size: 17px;
+                letter-spacing: 5px;
             }
 
             section {
                 padding: 22px;
             }
+
+            nav {
+                gap: 12px 18px;
+            }
+
+            nav a {
+                font-size: 15px;
+            }
+
         }
+
     </style>
+
 </head>
+
 
 <body>
 
-    <!-- Kopfbereich -->
+    <!-- HEADER -->
+
     <header>
-        <h1>Heribert</h1>
+
+        <h1 class="kuenstlername">
+            Heribert
+        </h1>
+
+        <p class="untertitel">
+            POESIE
+        </p>
 
         <p class="leitspruch">
             Bleibt bei der Wahrheit<br>
             und in der Magie.
         </p>
+
     </header>
 
 
-    <!-- Navigation -->
+    <!-- NAVIGATION -->
+
     <nav aria-label="Hauptnavigation">
-        <a href="index.html" aria-current="page">Startseite</a>
+
+        <a href="index.html">Startseite</a>
+
         <a href="gedichte.html">Gedichte</a>
+
         <a href="geschichten.html">Geschichten</a>
+
         <a href="gedanken.html">Gedanken</a>
+
         <a href="galerie.html">Galerie</a>
+
         <a href="#ueber">Über mich</a>
+
         <a href="#kontakt">Kontakt</a>
+
     </nav>
 
 
+    <!-- HAUPTINHALT -->
+
     <main>
 
-        <!-- Begrüßung -->
+
+        <!-- WILLKOMMEN -->
+
         <section id="willkommen">
+
             <h2>Willkommen</h2>
 
             <p>
-                Willkommen im Dichterarchiv von Heribert (Website in Arbeit).
+                Willkommen im Dichterarchiv
+                von Heribert.
             </p>
 
             <p>
-                Hier finden sich Gedichte, Geschichten
-                und Gedanken über das Leben,
-                die Liebe, die Freiheit und das Sein.
+                Hier finden sich Gedichte,
+                Geschichten und Gedanken
+                über das Leben, die Liebe,
+                die Freiheit und das Sein.
             </p>
 
             <p>
-                Ein Ort für Worte, Träume und die
-                unerschöpfliche Kraft der Fantasie.
+                Ein Ort für Worte, Träume
+                und die unerschöpfliche
+                Kraft der Fantasie.
             </p>
+
         </section>
 
 
-        <!-- Über mich -->
+        <!-- ÜBER MICH -->
+
         <section id="ueber">
+
             <h2>Über mich</h2>
 
             <p>
-                Ich bin ein Mann, der Erfüllung in
-                Kunst, Frauen und Poesie findet.
+                Ich bin ein Mann, der Erfüllung
+                in Kunst, Frauen und Poesie findet.
             </p>
 
             <p>
-                Ich bin einzig und allein der Wahrheit
-                und meinem eigenen Sinn verpflichtet.
+                Ich bin einzig und allein
+                der Wahrheit und meinem
+                eigenen Sinn verpflichtet.
             </p>
 
             <p>
                 Als Poet sehe ich meine Aufgabe darin,
                 mein Sein mit der Welt zu teilen.
             </p>
+
         </section>
 
 
-        <!-- Gedichtarchiv -->
+        <!-- GEDICHTARCHIV -->
+
         <section id="gedichte">
+
             <h2>Aus dem Gedichtarchiv</h2>
 
             <p>
-                Eine Sammlung meiner poetischen Werke.
+                Eine Sammlung meiner
+                poetischen Werke.
             </p>
 
+
             <div class="archiv-eintrag">
+
                 <h3>
                     <a href="gedichte/die-unsichtbaren.html">
                         Die Unsichtbaren
@@ -243,11 +392,15 @@
 
                 <p>
                     Über den Willen, die Träume
-                    und das Streben nach dem Unerreichbaren.
+                    und das Streben nach dem
+                    Unerreichbaren.
                 </p>
+
             </div>
 
+
             <div class="archiv-eintrag">
+
                 <h3>
                     <a href="gedichte/das-herz-brennt.html">
                         Das Herz brennt
@@ -255,123 +408,201 @@
                 </h3>
 
                 <p>
-                    Ein Gedicht über die ungebändigte
-                    Kraft des Herzens.
+                    Ein Gedicht über die
+                    ungebändigte Kraft
+                    des Herzens.
                 </p>
+
             </div>
 
+
             <p>
-                <a class="weiterlesen" href="gedichte.html">
+                <a class="weiterlesen"
+                   href="gedichte.html">
+
                     Zum vollständigen Gedichtarchiv &rarr;
+
                 </a>
             </p>
+
         </section>
 
 
-        <!-- Geschichten -->
+        <!-- GESCHICHTEN -->
+
         <section id="geschichten">
+
             <h2>Geschichten</h2>
 
             <p>
                 Erzählungen über Begegnungen,
-                Schönheit und die Geheimnisse des Lebens.
+                Schönheit und die Geheimnisse
+                des Lebens.
             </p>
 
-            <div class="archiv-eintrag">
-                <h3>Das Fräulein mit den goldenen Augen</h3>
-            </div>
 
             <div class="archiv-eintrag">
-                <h3>Das Fräulein mit den blauen Augen</h3>
+
+                <h3>
+                    Das Fräulein mit den goldenen Augen
+                </h3>
+
             </div>
 
+
             <div class="archiv-eintrag">
-                <h3>Das Fräulein mit den braunen Augen</h3>
+
+                <h3>
+                    Das Fräulein mit den blauen Augen
+                </h3>
+
             </div>
+
+
+            <div class="archiv-eintrag">
+
+                <h3>
+                    Das Fräulein mit den braunen Augen
+                </h3>
+
+            </div>
+
 
             <p>
-                <a class="weiterlesen" href="geschichten.html">
+                <a class="weiterlesen"
+                   href="geschichten.html">
+
                     Alle Geschichten entdecken &rarr;
+
                 </a>
             </p>
+
         </section>
 
 
-        <!-- Gedanken -->
+        <!-- PHILOSOPHIE -->
+
         <section id="gedanken">
+
             <h2>Gedanken und Philosophie</h2>
 
             <p>
-                Gedanken über Wahrheit, Freiheit,
-                Liebe und die menschliche Natur.
+                Gedanken über Wahrheit,
+                Freiheit, Liebe und
+                die menschliche Natur.
             </p>
 
             <p>
-                Hier finden persönliche Betrachtungen
-                und philosophische Überlegungen ihren Platz.
+                Hier finden persönliche
+                Betrachtungen und philosophische
+                Abhandlungen ihren Platz.
             </p>
 
             <p>
-                <a class="weiterlesen" href="gedanken.html">
+                <a class="weiterlesen"
+                   href="gedanken.html">
+
                     Zu meinen Gedanken &rarr;
+
                 </a>
             </p>
+
         </section>
 
 
-        <!-- Kunstgalerie -->
+        <!-- GALERIE -->
+
         <section id="galerie">
+
             <h2>Kunst und Illustrationen</h2>
 
             <p>
-                Neben der Poesie finden hier auch
-                Zeichnungen, Gemälde und andere
-                künstlerische Werke ihren Platz.
+                Neben der Poesie finden hier
+                auch Zeichnungen, Gemälde
+                und andere künstlerische
+                Werke ihren Platz.
             </p>
 
+            <!-- Beispiel für ein späteres Bild:
+
+            <a href="bilder/ritter.jpg"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img
+                    src="bilder/ritter.jpg"
+                    alt="Ein Ritter reitet in die Dunkelheit"
+                    class="kunstbild">
+
+            </a>
+
+            -->
+
             <p>
-                <a class="weiterlesen" href="galerie.html">
+                <a class="weiterlesen"
+                   href="galerie.html">
+
                     Zur Galerie &rarr;
+
                 </a>
             </p>
+
         </section>
 
 
-        <!-- Kontakt -->
+        <!-- KONTAKT -->
+
         <section id="kontakt">
+
             <h2>Kontakt</h2>
 
             <p>
-                Für Fragen, Anregungen oder
-                einen Gedankenaustausch:
+                Für Fragen, Anregungen
+                oder einen Gedankenaustausch:
             </p>
 
             <p>
                 <a href="mailto:Wellenreiter14@protonmail.de">
-                    Wellenreiter14@protonmail.com
+
+                    Wellenreiter14@protonmail.de
+
                 </a>
             </p>
+
         </section>
+
 
     </main>
 
 
-    <!-- Fußbereich -->
+    <!-- FOOTER -->
+
     <footer>
+
         <p>
             &copy; 2026 Heribert Poesie
         </p>
 
         <p>
-            <a href="impressum.html">Impressum</a>
+
+            <a href="impressum.html">
+                Impressum
+            </a>
+
             |
-            <a href="datenschutz.html">Datenschutz</a>
+
+            <a href="datenschutz.html">
+                Datenschutz
+            </a>
+
         </p>
 
         <p>
             www.heribert-poesie.de
         </p>
+
     </footer>
+
 
 </body>
 </html>

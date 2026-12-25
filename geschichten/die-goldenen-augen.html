@@ -3,187 +3,574 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Das Fräulein mit den goldenen Augen | Heribert Poesie</title>
-<meta name="description" content="Das Fräulein mit den goldenen Augen – Heribert Poesie. Gedichte, Geschichten und Gedanken.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+
+<meta name="description" content="Eine Begegnung zwischen Begehren, Verletzlichkeit und Freiheit. Eine Kurzgeschichte von Heribert Poesie.">
+
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Georgia,"Times New Roman",serif;max-width:1000px;margin:0 auto;padding:20px;line-height:1.8;background:#f8f5f0;color:#333}
-header{text-align:center;padding:55px 20px 35px}
-.kuenstlername{font-family:"Parisienne",cursive;font-size:82px;font-weight:normal;color:#6b4e2e;line-height:1.2;margin:0}
-.untertitel{font-size:20px;letter-spacing:7px;color:#59432d;margin:0}
-.leitspruch{font-style:italic;font-size:18px;color:#765c40;margin-top:22px}
-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 25px;padding:18px 0;margin-bottom:35px;border-top:1px solid #d9cbb8;border-bottom:1px solid #d9cbb8}
-nav a,footer a{color:#6b4e2e;text-decoration:none}
-nav a:hover,footer a:hover,.eintrag a:hover{text-decoration:underline;color:#a17642}
-main{min-height:45vh}
-section,.inhalt{background:white;padding:35px;margin:25px 0;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-h2{color:#59432d;font-size:26px;font-weight:normal;border-bottom:1px solid #e5dbce;padding-bottom:12px}
-h3{color:#59432d;font-weight:normal;margin-bottom:4px}
-.eintrag{padding:15px 0;border-bottom:1px solid #eee8df}
-.eintrag:last-child{border-bottom:0}
-.eintrag a,.zurueck{color:#76512e;text-decoration:none}
-.meta{color:#777;font-style:italic;font-size:15px}
-.textwerk{font-size:18px;line-height:2;white-space:pre-line}
-.gedicht{font-style:italic;text-align:center;white-space:pre-line;line-height:2.1;margin:30px auto}
-footer{text-align:center;margin-top:45px;padding:25px 10px;border-top:1px solid #d9cbb8;color:#777;font-size:14px}
-footer a{margin:0 8px}
-@media(max-width:600px){body{padding:12px}header{padding:35px 10px}.kuenstlername{font-size:65px}section,.inhalt{padding:22px}nav{gap:12px 18px}nav a{font-size:15px}.textwerk{font-size:17px}}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f8f5f0;
+    color: #3d342c;
+    font-family: Georgia, serif;
+    line-height: 1.8;
+}
+
+/* Kopfbereich */
+
+header {
+    text-align: center;
+    padding: 35px 20px 25px;
+    background: #eee7dc;
+    border-bottom: 1px solid #d8cbb9;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 34px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: #59432d;
+}
+
+header p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #876d50;
+}
+
+/* Navigation */
+
+nav {
+    text-align: center;
+    padding: 16px 10px;
+    background: #f1ebe2;
+    border-bottom: 1px solid #e1d7c9;
+}
+
+nav a {
+    display: inline-block;
+    margin: 5px 12px;
+    color: #59432d;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #a17b4e;
+    text-decoration: underline;
+}
+
+/* Hauptbereich */
+
+main {
+    max-width: 1000px;
+    margin: 45px auto;
+    padding: 45px 35px;
+    background: #fffdfa;
+    border: 1px solid #e7ded2;
+    box-shadow: 0 4px 18px rgba(70, 50, 30, 0.06);
+}
+
+/* Überschrift */
+
+.titelbereich {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.titelbereich h2 {
+    margin: 0;
+    color: #59432d;
+    font-size: 34px;
+    font-weight: normal;
+    line-height: 1.4;
+}
+
+.untertitel {
+    margin-top: 12px;
+    color: #92795e;
+    font-style: italic;
+    font-size: 17px;
+}
+
+.autor {
+    margin-top: 18px;
+    color: #9a8b7b;
+    font-size: 14px;
+}
+
+/* Titelbild */
+
+.titelbild {
+    max-width: 760px;
+    margin: 0 auto 45px;
+}
+
+.titelbild img {
+    display: block;
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+.bildunterschrift {
+    margin-top: 9px;
+    text-align: center;
+    color: #998b7c;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* Geschichte */
+
+.geschichte {
+    max-width: 720px;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.95;
+}
+
+.geschichte p {
+    margin: 0 0 25px;
+    text-align: left;
+}
+
+.geschichte .einstieg {
+    font-size: 20px;
+    font-weight: bold;
+    color: #59432d;
+    margin-bottom: 30px;
+}
+
+.geschichte .dialog {
+    color: #765c40;
+}
+
+.ende {
+    margin-top: 45px;
+    text-align: center;
+    color: #92795e;
+    font-style: italic;
+}
+
+/* Zurück-Link */
+
+.zurueck {
+    text-align: center;
+    margin-top: 55px;
+}
+
+.zurueck a {
+    display: inline-block;
+    padding: 11px 24px;
+    border: 1px solid #b9a58b;
+    color: #59432d;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.zurueck a:hover {
+    background: #eee7dc;
+}
+
+/* Fußbereich */
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    color: #897a69;
+    font-size: 13px;
+}
+
+footer a {
+    color: #765c40;
+    text-decoration: none;
+}
+
+/* Mobilgeräte */
+
+@media (max-width: 650px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        margin: 5px 7px;
+        font-size: 14px;
+    }
+
+    main {
+        margin: 18px 10px;
+        padding: 28px 18px;
+    }
+
+    .titelbereich h2 {
+        font-size: 27px;
+    }
+
+    .geschichte {
+        font-size: 17px;
+        line-height: 1.85;
+    }
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<h1 class="kuenstlername">Heribert</h1>
-<p class="untertitel">POESIE</p>
-<p class="leitspruch">Bleibt bei der Wahrheit<br>und in der Magie.</p>
+    <h1>Heribert</h1>
+    <p>POESIE</p>
 </header>
-<nav aria-label="Hauptnavigation"><a href="../index.html">Startseite</a><a href="../gedichte.html">Gedichte</a><a href="../geschichten.html">Geschichten</a><a href="../gedanken.html">Gedanken</a><a href="../galerie.html">Galerie</a></nav>
+
+<nav>
+    <a href="../index.html">Startseite</a>
+    <a href="../gedichte.html">Gedichte</a>
+    <a href="../gedanken.html">Gedanken</a>
+    <a href="../galerie.html">Galerie</a>
+    <a href="../index.html#kontakt">Kontakt</a>
+</nav>
+
 <main>
-<section>
-<p class="meta">Geschichte · Heribert Poesie</p>
-<h2>Das Fräulein mit den goldenen Augen</h2>
-<div class="textwerk">
-<p><strong>Es war einer dieser Abende, an denen die Luft anders roch.</strong></p>
-<p>
 
+    <div class="titelbereich">
+        <h2>Das Fräulein mit den goldenen Augen</h2>
 
-Ich öffnete die Tür zur Bar und sah sie sofort. Sie saß allein an der Theke, als hätte sie genau auf diesen Moment gewartet.  
-Ihre Augen waren golden und unruhig, als hätte die Nacht in ihnen keinen Unterschied mehr gelassen zwischen Begehren und Flucht.
+        <div class="untertitel">
+            Eine Begegnung zwischen Begehren und Freiheit
+        </div>
 
-Ich setzte mich zwei Stühle weiter und bestellte etwas.
+        <div class="autor">
+            Eine Kurzgeschichte von Heribert
+        </div>
+    </div>
 
-„Was machst du?“, fragte ich nach einer Weile.
+    <!-- Optionales Titelbild:
+         Bilddatei in den Ordner geschichten legen.
+         Beispiel: goldene-augen.jpg
+         Nur mit Zustimmung der abgebildeten Person verwenden. -->
 
-Sie drehte das Glas zwischen den Fingern.  
-„Denke. Denke über das Leben.“
+    <div class="titelbild">
+        <img src="goldene-augen.jpg"
+             alt="Atmosphärische Aufnahme als Titelbild"
+             onerror="this.style.display='none';">
 
-Ihr Lächeln kam langsam. Nicht freundlich. Eher wissend.
+        <div class="bildunterschrift">
+            Das Fräulein mit den goldenen Augen
+        </div>
+    </div>
 
-„Die Männer nehmen mich und verschwinden einfach“, sagte sie. „Dabei bin ich die Schönste hier. Findest du nicht?“
+    <article class="geschichte">
 
-„Ich habe nicht hingesehen“, sagte ich mit langsamer Stimme.
+        <p class="einstieg">
+            Es war einer dieser Abende, an denen die Luft anders roch.
+        </p>
 
-Das stimmte nicht. Ich hatte sehr genau hingesehen. Nur nicht auf das, was sie erwartete. Nicht auf den Mund, nicht auf ihre Brüste, nicht auf ihren Hintern – nur einen Ort hatte ich beobachtet. Ich hatte in ihre Augen gesehen und etwas gefunden, das ich schon lange für begraben gehalten hatte. Vielleicht hatte ich auch zu lange hineingesehen.
+        <p>
+            Ich öffnete die Tür zur Bar und sah sie sofort. Sie saß allein
+            an der Theke, als hätte sie genau auf diesen Moment gewartet.
+            Ihre Augen waren golden und unruhig, als hätte die Nacht in
+            ihnen keinen Unterschied mehr gelassen zwischen Begehren
+            und Flucht.
+        </p>
 
-„Du bist nicht aus dieser Welt“, sagte ich.
+        <p>
+            Ich setzte mich zwei Stühle weiter und bestellte etwas.
+        </p>
 
-Sie lachte leise. Diesmal ganz anders.  
-„Ich dachte schon, du merkst es nie.“
+        <p class="dialog">„Was machst du?“, fragte ich nach einer Weile.</p>
 
-Plötzlich nahmen ihre kleinen, warmen Hände meine Hand, und ich wusste: Von irgendwoher kannte ich sie. Ich kannte diesen Funken. Ich zog sie zu mir und küsste sie, vor Ort und Stelle. Was ich erlebte, war etwas, das tief in mir verschlossen gelegen hatte. Da war auf einmal dieser Ruf nach Freiheit.
+        <p>
+            Sie drehte das Glas zwischen den Fingern.
+        </p>
 
-Wir standen draußen im leichten Regen. Das Summen der Straße lag unter unserer Stille. Irgendwann fuhren wir. Es war keine Entscheidung, eher eine Folge.
+        <p class="dialog">„Denke. Denke über das Leben.“</p>
 
-In meiner Wohnung wurde sie wilder, je näher ich ihr kam. Ihr Lachen klang glücklich und zugleich scharf. Sie wehrte sich und zog mich gleichzeitig tiefer, und je tiefer es ging, desto mehr geriet ich selbst in Gefahr.
+        <p>
+            Ihr Lächeln kam langsam. Nicht freundlich. Eher wissend.
+        </p>
 
-„Du gehörst zu denen, die nehmen und danach alles in den Dreck werfen“, sagte sie plötzlich.
+        <p class="dialog">
+            „Die Männer nehmen mich und verschwinden einfach“, sagte sie.
+            „Dabei bin ich die Schönste hier. Findest du nicht?“
+        </p>
 
-Ich hielt inne.
+        <p class="dialog">
+            „Ich habe nicht hingesehen“, sagte ich mit langsamer Stimme.
+        </p>
 
-Unter der Wildheit lag etwas Rohes.
+        <p>
+            Das stimmte nicht. Ich hatte sehr genau hingesehen. Nur nicht
+            auf das, was sie erwartete. Nicht auf den Mund, nicht auf ihre
+            Brüste, nicht auf ihren Hintern – nur einen Ort hatte ich
+            beobachtet. Ich hatte in ihre Augen gesehen und etwas gefunden,
+            das ich schon lange für begraben gehalten hatte. Vielleicht
+            hatte ich auch zu lange hineingesehen.
+        </p>
 
-„Normalerweise lerne ich Frauen erst kennen“, sagte ich.
+        <p class="dialog">„Du bist nicht aus dieser Welt“, sagte ich.</p>
 
-Sie lächelte schief.  
-„Ach. Einer von denen. Der ehren will. Verständnis zeigen. Der die Liebe höher schätzt als die Lust. Dabei will ich nur deinen Körper.“
+        <p>
+            Sie lachte leise. Diesmal ganz anders.
+        </p>
 
-Dann kippte etwas.
+        <p class="dialog">„Ich dachte schon, du merkst es nie.“</p>
 
-Sie riss sich los, warf Dinge, fluchte, wurde laut. Für einen Moment war sie keine verführerische Frau mehr, sondern jemand, der etwas nicht mehr tragen konnte.
+        <p>
+            Plötzlich nahmen ihre kleinen, warmen Hände meine Hand, und
+            ich wusste: Von irgendwoher kannte ich sie. Ich kannte diesen
+            Funken. Ich zog sie zu mir und küsste sie, vor Ort und Stelle.
+            Was ich erlebte, war etwas, das tief in mir verschlossen
+            gelegen hatte. Da war auf einmal dieser Ruf nach Freiheit.
+        </p>
 
-Plötzlich blieb sie stehen und sah mich an.
+        <p>
+            Wir standen draußen im leichten Regen. Das Summen der Straße
+            lag unter unserer Stille. Irgendwann fuhren wir. Es war keine
+            Entscheidung, eher eine Folge.
+        </p>
 
-„Du nimmst mich jetzt, und morgen bin ich eine Geschichte von dir.“
+        <p>
+            In meiner Wohnung wurde sie wilder, je näher ich ihr kam.
+            Ihr Lachen klang glücklich und zugleich scharf. Sie wehrte
+            sich und zog mich gleichzeitig tiefer, und je tiefer es ging,
+            desto mehr geriet ich selbst in Gefahr.
+        </p>
 
-„Das ist nicht, was ich will.“
+        <p class="dialog">
+            „Du gehörst zu denen, die nehmen und danach alles in den Dreck
+            werfen“, sagte sie plötzlich.
+        </p>
 
-„Doch.“ Ein kaltes Lächeln trat hervor. „Du willst es nur schön nennen. Als müsstest du für beide denken.“
+        <p>Ich hielt inne.</p>
 
-Ich ging auf sie zu. Sie wich einen Schritt zurück.
+        <p>Unter der Wildheit lag etwas Rohes.</p>
 
-„Sag nicht, dass ich anders bin. Sag nicht, dass du mich siehst. Das machen die alle, bevor sie gehen.“
+        <p class="dialog">
+            „Normalerweise lerne ich Frauen erst kennen“, sagte ich.
+        </p>
 
-„Vielleicht gehe ich nicht.“
+        <p>
+            Sie lächelte schief.
+        </p>
 
-Einen Moment lang sah sie aus, als würde sie das ernst nehmen. Dann lachte sie kurz und hart.
+        <p class="dialog">
+            „Ach. Einer von denen. Der ehren will. Verständnis zeigen.
+            Der die Liebe höher schätzt als die Lust. Dabei will ich nur
+            deinen Körper.“
+        </p>
 
-„Dann bist du gefährlicher.“
+        <p>Dann kippte etwas.</p>
 
-Sie griff nach ihren Kleidern, warf sie wieder hin, stieß etwas vom Tisch. Kleine, kurze Schläge gegen mich, gegen alles.
+        <p>
+            Sie riss sich los, warf Dinge, fluchte, wurde laut. Für einen
+            Moment war sie keine verführerische Frau mehr, sondern jemand,
+            der etwas nicht mehr tragen konnte.
+        </p>
 
-„Ich hasse es, wenn ein Mann gut zu mir ist“, sagte sie. „Dann fange ich an zu hoffen. Das vertrage ich nicht.“
+        <p>Plötzlich blieb sie stehen und sah mich an.</p>
 
-Sie schlug nach meinem Arm, nicht stark, aber ernst. Als ich sie trotzdem festhielt, blieb sie plötzlich ganz still.
+        <p class="dialog">
+            „Du nimmst mich jetzt, und morgen bin ich eine Geschichte
+            von dir.“
+        </p>
 
-„Wenn du mich jetzt tröstest“, flüsterte sie, „dann bring mich danach nach Hause und komm nie wieder.“
+        <p class="dialog">„Das ist nicht, was ich will.“</p>
 
-Nach einer Weile lag ihr blonder Kopf an meiner Brust. Als würde sie wieder Kind, klein und zärtlich, keine Naturgewalt mehr.
+        <p>
+            „Doch.“ Ein kaltes Lächeln trat hervor. „Du willst es nur
+            schön nennen. Als müsstest du für beide denken.“
+        </p>
 
-„Ich dachte, du bist hier, um mich zu ficken“, sagte sie leise. „Nicht um mich zu halten. Was bist du eigentlich?“
+        <p>
+            Ich ging auf sie zu. Sie wich einen Schritt zurück.
+        </p>
 
-Ich wusste keine Antwort.
+        <p class="dialog">
+            „Sag nicht, dass ich anders bin. Sag nicht, dass du mich
+            siehst. Das machen die alle, bevor sie gehen.“
+        </p>
 
-Später lagen wir im Bett. Sie atmete ruhig. Ich blieb wach und fragte mich, wie sie gewesen war, bevor das alles in ihr war.
+        <p class="dialog">„Vielleicht gehe ich nicht.“</p>
 
-Am nächsten Morgen stand sie schon angezogen am Fenster. Wieder aufrecht. Wieder glatt.
+        <p>
+            Einen Moment lang sah sie aus, als würde sie das ernst nehmen.
+            Dann lachte sie kurz und hart.
+        </p>
 
-„Willst du Tee?“
+        <p class="dialog">„Dann bist du gefährlicher.“</p>
 
-„Gut.“
+        <p>
+            Sie griff nach ihren Kleidern, warf sie wieder hin, stieß etwas
+            vom Tisch. Kleine, kurze Schläge gegen mich, gegen alles.
+        </p>
 
-Wir tranken Kamille in der Küche. Der Streit von der Nacht lag zwischen uns, aber keiner rührte ihn an.
+        <p class="dialog">
+            „Ich hasse es, wenn ein Mann gut zu mir ist“, sagte sie.
+            „Dann fange ich an zu hoffen. Das vertrage ich nicht.“
+        </p>
 
-„Wie heißt du?“
+        <p>
+            Sie schlug nach meinem Arm, nicht stark, aber ernst. Als ich
+            sie trotzdem festhielt, blieb sie plötzlich ganz still.
+        </p>
 
-Ihre Augen flackerten kurz. Diesmal nicht golden und manisch, sondern etwas gebrochen.
+        <p class="dialog">
+            „Wenn du mich jetzt tröstest“, flüsterte sie, „dann bring
+            mich danach nach Hause und komm nie wieder.“
+        </p>
 
-„Wieso willst du das wissen? Damit du mich nach meiner Hand fragen und mir erzählen kannst, wie wunderbar Gefühle zueinander sind?“
+        <p>
+            Nach einer Weile lag ihr blonder Kopf an meiner Brust.
+            Als würde sie wieder Kind, klein und zärtlich, keine
+            Naturgewalt mehr.
+        </p>
 
-Sie sah mich an. Für einen Moment war kein Spiel mehr da. Nur Müdigkeit. Und etwas, das fast wie Mitleid aussah. Nicht für sich. Für mich.
+        <p class="dialog">
+            „Ich dachte, du bist hier, um mich zu ficken“, sagte sie leise.
+            „Nicht um mich zu halten. Was bist du eigentlich?“
+        </p>
 
-Dann war es wieder weg.
+        <p>Ich wusste keine Antwort.</p>
 
-Später fuhren wir hinaus, aus der Stadt, in die Wälder, an einen See.
+        <p>
+            Später lagen wir im Bett. Sie atmete ruhig. Ich blieb wach
+            und fragte mich, wie sie gewesen war, bevor das alles in
+            ihr war.
+        </p>
 
-„Schön hier“, sagte sie. „Die Sonne scheint, und so kühl ist es nicht.“
+        <p>
+            Am nächsten Morgen stand sie schon angezogen am Fenster.
+            Wieder aufrecht. Wieder glatt.
+        </p>
 
-„Ja. Schau, die Enten.“
+        <p class="dialog">„Willst du Tee?“</p>
 
-Sie zuckte kaum mit den Schultern.  
-„Ja, Enten. Und jetzt?“
+        <p class="dialog">„Gut.“</p>
 
-Dann waren da wieder diese Augen von gestern. Gold und Unruhe.
+        <p>
+            Wir tranken Kamille in der Küche. Der Streit von der Nacht
+            lag zwischen uns, aber keiner rührte ihn an.
+        </p>
 
-„Willst du nicht erstmal \ldots“
+        <p class="dialog">„Wie heißt du?“</p>
 
-Bevor ich den Satz beenden konnte, zog sie sich aus und sprang ins Wasser. Die Kleider blieben hinter ihr auf dem Boden verstreut. Ich folgte ihr.
+        <p>
+            Ihre Augen flackerten kurz. Diesmal nicht golden und manisch,
+            sondern etwas gebrochen.
+        </p>
 
-Was danach geschah, braucht man nicht auszuführen.
+        <p class="dialog">
+            „Wieso willst du das wissen? Damit du mich nach meiner Hand
+            fragen und mir erzählen kannst, wie wunderbar Gefühle
+            zueinander sind?“
+        </p>
 
-Später trockneten wir uns in der Sonne. Zum ersten Mal sah ich die Einzelheiten ihres Körpers in Ruhe. Die kleinen Ohrläppchen. Die Linie ihres Nackens. Die kleinen Verletzungen – doch sie blieb voller Stolz und Eitelkeit. Hier war sie ganz sicher. Während ich sie ansah, verging die Zeit schneller, als sie gekommen war.
+        <p>
+            Sie sah mich an. Für einen Moment war kein Spiel mehr da.
+            Nur Müdigkeit. Und etwas, das fast wie Mitleid aussah.
+            Nicht für sich. Für mich.
+        </p>
 
-Ich brachte sie nach Hause. Ihre Wohnung war klein, warm und voller Kräuter und Pflanzen.
+        <p>Dann war es wieder weg.</p>
 
-„So, ist das dein Paradies?“, fragte ich.
+        <p>
+            Später fuhren wir hinaus, aus der Stadt, in die Wälder,
+            an einen See.
+        </p>
 
-„Klar“, sagte sie. „Ich habe meine Ziele. Dazu gehören all die kleinen und großen Lebewesen. Die Bäume. Der Wald. Das ist mein eigentliches Zuhause. Dahin werde ich eines Tages gehen.“
+        <p class="dialog">
+            „Schön hier“, sagte sie. „Die Sonne scheint, und so kühl
+            ist es nicht.“
+        </p>
 
-„Um was zu finden?“, fragte ich.
+        <p class="dialog">„Ja. Schau, die Enten.“</p>
 
-Zum ersten Mal sah ich sie wirklich lächeln, als wäre für einen Moment wieder alles von ihr da.
+        <p>
+            Sie zuckte kaum mit den Schultern.
+        </p>
 
-Ich küsste sie zum Abschied und ging.  
-Für einen Moment war ich in ihrem Paradies gewesen.</p>
-</div>
-<p><a class="zurueck" href="../geschichten.html">&larr; Zurück zum Geschichtenarchiv</a></p>
-</section></main>
+        <p class="dialog">„Ja, Enten. Und jetzt?“</p>
+
+        <p>
+            Dann waren da wieder diese Augen von gestern. Gold und Unruhe.
+        </p>
+
+        <p class="dialog">„Willst du nicht erstmal …“</p>
+
+        <p>
+            Bevor ich den Satz beenden konnte, zog sie sich aus und
+            sprang ins Wasser. Die Kleider blieben hinter ihr auf dem
+            Boden verstreut. Ich folgte ihr.
+        </p>
+
+        <p>Was danach geschah, braucht man nicht auszuführen.</p>
+
+        <p>
+            Später trockneten wir uns in der Sonne. Zum ersten Mal sah
+            ich die Einzelheiten ihres Körpers in Ruhe. Die kleinen
+            Ohrläppchen. Die Linie ihres Nackens. Die kleinen
+            Verletzungen – doch sie blieb voller Stolz und Eitelkeit.
+            Hier war sie ganz sicher. Während ich sie ansah, verging
+            die Zeit schneller, als sie gekommen war.
+        </p>
+
+        <p>
+            Ich brachte sie nach Hause. Ihre Wohnung war klein, warm
+            und voller Kräuter und Pflanzen.
+        </p>
+
+        <p class="dialog">„So, ist das dein Paradies?“, fragte ich.</p>
+
+        <p class="dialog">
+            „Klar“, sagte sie. „Ich habe meine Ziele. Dazu gehören all
+            die kleinen und großen Lebewesen. Die Bäume. Der Wald.
+            Das ist mein eigentliches Zuhause. Dahin werde ich eines
+            Tages gehen.“
+        </p>
+
+        <p class="dialog">„Um was zu finden?“, fragte ich.</p>
+
+        <p>
+            Zum ersten Mal sah ich sie wirklich lächeln, als wäre für
+            einen Moment wieder alles von ihr da.
+        </p>
+
+        <p>
+            Ich küsste sie zum Abschied und ging.
+            Für einen Moment war ich in ihrem Paradies gewesen.
+        </p>
+
+        <div class="ende">
+            Ende
+        </div>
+
+    </article>
+
+    <div class="zurueck">
+        <a href="geschichten.html">← Zurück zu den Geschichten</a>
+    </div>
+
+</main>
+
 <footer>
-<p>&copy; 2026 Heribert Poesie</p>
-<p><a href="../impressum.html">Impressum</a> | <a href="../datenschutz.html">Datenschutz</a></p>
-<p>www.heribert-poesie.de</p>
+    <p>© Heribert Poesie</p>
+    <p>
+        <a href="../index.html">Startseite</a> |
+        <a href="../impressum.html">Impressum</a> |
+        <a href="../datenschutz.html">Datenschutz</a>
+    </p>
+    <p>Bleibt bei der Wahrheit und in der Magie.</p>
 </footer>
+
 </body>
 </html>

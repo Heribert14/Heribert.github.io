@@ -1,4 +1,4 @@
-   <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="de">
 
 <head>
@@ -51,6 +51,17 @@
         header {
             text-align: center;
             padding: 70px 20px 50px;
+        }
+
+        .header-bild {
+            display: block;
+            margin: 0 auto 25px auto;
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #d9cbb8;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
         }
 
         .kuenstlername {
@@ -242,6 +253,11 @@
                 padding: 40px 10px;
             }
 
+            .header-bild {
+                width: 130px;
+                height: 130px;
+            }
+
             .kuenstlername {
                 font-size: 72px;
             }
@@ -275,6 +291,10 @@
     <!-- HEADER -->
 
     <header>
+
+        <img src="bilder/portrait.jpg"
+             alt="Porträt von Heribert"
+             class="header-bild">
 
         <h1 class="kuenstlername">
             Heribert

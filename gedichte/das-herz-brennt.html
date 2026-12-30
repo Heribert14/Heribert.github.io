@@ -165,12 +165,15 @@
         }
 
 
-        /* Gedichtbild */
+        /* Gedichtbild – angepasst, damit es sich einfügt */
 
         .gedicht-bild {
             display: block;
+            width: auto;
             max-width: 100%;
+            max-height: 480px;
             height: auto;
+            object-fit: contain;
             margin: 10px auto 8px auto;
             border-radius: 8px;
             box-shadow: 0 3px 12px rgba(0,0,0,0.12);
@@ -267,6 +270,10 @@
                 font-size: 17px;
             }
 
+            .gedicht-bild {
+                max-height: 320px;
+            }
+
             .gedicht-bild-beschreibung {
                 font-size: 13px;
             }
@@ -335,7 +342,7 @@
                 Von Heribert
             </p>
 
-            <!-- BILD OBEN -->
+            <!-- BILD OBEN – eingepasst -->
             <img src="millais-krone-der-liebe.jpg"
                  alt="John Everett Millais: Die Krone der Liebe"
                  class="gedicht-bild">

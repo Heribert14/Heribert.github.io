@@ -1,262 +1,410 @@
 <!DOCTYPE html>
 <html lang="de">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <title>Die Krone der Liebe | Heribert Poesie</title>
+    <title>Das Herz brennt | Heribert Poesie</title>
 
-    <meta name="description" content="Ein Gedicht über ein Herz, das nicht aufhört zu schlagen – inspiriert von John Everett Millais‘ „Die Krone der Liebe“. Von Heribert.">
+    <meta name="description"
+          content="Das Herz brennt – ein Gedicht von Heribert über Liebe, Ewigkeit und ein Herz, das nicht aufhört zu schlagen.">
+
+    <!-- Kalligrafieschrift -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap"
+          rel="stylesheet">
 
     <style>
+
+        /* Allgemeine Gestaltung */
+
         * {
             box-sizing: border-box;
         }
 
-        body {
-            margin: 0;
-            background: #f8f5f0;
-            color: #3d342c;
-            font-family: Georgia, serif;
-            line-height: 1.8;
+        html {
+            scroll-behavior: smooth;
         }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.8;
+            background: #f8f5f0;
+            color: #333333;
+        }
+
+
+        /* Kopfbereich */
 
         header {
             text-align: center;
-            padding: 35px 20px 25px;
-            background: #eee7dc;
-            border-bottom: 1px solid #d8cbb9;
+            padding: 70px 20px 50px;
         }
 
-        header h1 {
-            margin: 0;
-            color: #6b4e2e;
-            font-size: 2.2rem;
+        .kuenstlername {
+            font-family: "Parisienne", cursive;
+            font-size: 100px;
             font-weight: normal;
+            color: #6b4e2e;
+            line-height: 1.3;
+            margin: 0;
         }
 
-        header p {
-            margin: 5px 0 0;
-            color: #765c40;
-            font-style: italic;
+        .untertitel {
+            font-family: Georgia, serif;
+            font-size: 22px;
+            letter-spacing: 8px;
+            color: #59432d;
+            margin-top: 0;
         }
+
+        .leitspruch {
+            font-style: italic;
+            font-size: 19px;
+            color: #765c40;
+            margin-top: 30px;
+        }
+
+
+        /* Navigation */
 
         nav {
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
-            gap: 25px;
-            padding: 15px;
-            background: #f1ebe2;
-            border-bottom: 1px solid #ded3c5;
+            gap: 12px 25px;
+            padding: 20px 0;
+            margin-bottom: 40px;
+
+            border-top: 1px solid #d9cbb8;
+            border-bottom: 1px solid #d9cbb8;
         }
 
         nav a {
-            color: #59432d;
             text-decoration: none;
-            font-size: 0.95rem;
+            color: #6b4e2e;
+            font-size: 17px;
         }
 
         nav a:hover {
+            color: #a17642;
             text-decoration: underline;
         }
 
-        main {
-            max-width: 1000px;
-            margin: 45px auto;
-            padding: 45px 30px;
-            background: #fffdfa;
-            border: 1px solid #e8dfd3;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+
+        /* Inhaltsbereiche */
+
+        section {
+            background: white;
+            padding: 35px;
+            margin: 25px 0;
+            border-radius: 8px;
+
+            box-shadow:
+                0 2px 8px rgba(0,0,0,0.06);
         }
 
-        .kunstwerk {
-            max-width: 720px;
-            margin: 0 auto 45px;
-            text-align: center;
-        }
-
-        .kunstwerk img {
-            max-width: 100%;
-            height: auto;
-            display: block;
-            margin: 0 auto;
-            border: 1px solid #e8dfd3;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
-        }
-
-        .kunstwerk figcaption {
-            margin-top: 12px;
-            color: #92775b;
-            font-style: italic;
-            font-size: 0.9rem;
-            line-height: 1.5;
-        }
-
-        .titelbereich {
-            text-align: center;
-            margin-bottom: 45px;
-        }
-
-        .titelbereich h2 {
-            color: #6b4e2e;
-            font-size: 2rem;
+        h2 {
+            color: #59432d;
+            font-size: 26px;
             font-weight: normal;
-            margin-bottom: 10px;
+
+            border-bottom: 1px solid #e5dbce;
+            padding-bottom: 12px;
         }
 
-        .untertitel {
-            color: #92775b;
+        h3 {
+            color: #59432d;
+            font-weight: normal;
+        }
+
+        p {
+            margin-bottom: 18px;
+        }
+
+
+        /* Gedicht */
+
+        .gedicht-titel {
+            font-family: "Parisienne", cursive;
+            font-size: 64px;
+            font-weight: normal;
+            color: #6b4e2e;
+            text-align: center;
+            line-height: 1.3;
+            margin: 0 0 10px 0;
+        }
+
+        .gedicht-verfasser {
+            text-align: center;
             font-style: italic;
+            font-size: 19px;
+            color: #765c40;
+            margin-top: 0;
+            margin-bottom: 40px;
         }
 
         .gedicht {
-            max-width: 620px;
-            margin: 0 auto;
-            font-size: 1.1rem;
-            line-height: 2.05;
-            text-align: center;
-        }
-
-        .gedicht p {
-            margin: 0 0 32px;
-        }
-
-        .widmung {
-            margin-top: 45px;
-            padding-top: 25px;
-            border-top: 1px solid #ded3c5;
-            color: #765c40;
             font-style: italic;
+            white-space: pre-line;
             text-align: center;
+            margin: 30px auto;
+            line-height: 2;
+            font-size: 19px;
         }
+
+
+        /* Gedichtbild */
+
+        .gedicht-bild {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 10px auto 8px auto;
+            border-radius: 8px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+            border: 1px solid #e5dbce;
+        }
+
+        .gedicht-bild-beschreibung {
+            text-align: center;
+            font-style: italic;
+            font-size: 14px;
+            color: #777;
+            margin-top: 0;
+            margin-bottom: 35px;
+        }
+
+
+        /* Zurück-Link */
 
         .zurueck {
+            display: block;
             text-align: center;
-            margin-top: 55px;
-        }
-
-        .zurueck a {
-            color: #6b4e2e;
+            margin-top: 30px;
+            color: #76512e;
             text-decoration: none;
         }
 
-        .zurueck a:hover {
+        .zurueck:hover {
             text-decoration: underline;
         }
 
+
+        /* Footer */
+
         footer {
             text-align: center;
-            padding: 30px 20px;
-            background: #eee7dc;
-            border-top: 1px solid #d8cbb9;
-            color: #765c40;
-            font-size: 0.9rem;
+            margin-top: 45px;
+            padding: 25px 10px;
+
+            border-top: 1px solid #d9cbb8;
+
+            color: #777;
+            font-size: 14px;
         }
 
         footer a {
-            color: #59432d;
+            color: #6b4e2e;
             text-decoration: none;
             margin: 0 8px;
         }
 
-        @media (max-width: 650px) {
-            header h1 {
-                font-size: 1.8rem;
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+
+        /* Smartphone */
+
+        @media (max-width: 600px) {
+
+            body {
+                padding: 12px;
+            }
+
+            header {
+                padding: 40px 10px;
+            }
+
+            .kuenstlername {
+                font-size: 72px;
+            }
+
+            .untertitel {
+                font-size: 17px;
+                letter-spacing: 5px;
+            }
+
+            section {
+                padding: 22px;
             }
 
             nav {
-                gap: 12px;
+                gap: 12px 18px;
             }
 
-            main {
-                margin: 20px 10px;
-                padding: 30px 20px;
+            nav a {
+                font-size: 15px;
             }
 
-            .titelbereich h2 {
-                font-size: 1.65rem;
+            .gedicht-titel {
+                font-size: 46px;
             }
 
             .gedicht {
-                font-size: 1rem;
-                line-height: 1.95;
+                font-size: 17px;
             }
+
+            .gedicht-bild-beschreibung {
+                font-size: 13px;
+            }
+
         }
+
     </style>
+
 </head>
+
 
 <body>
 
-<header>
-    <h1>Heribert Poesie</h1>
-    <p>Bleibt bei der Wahrheit und in der Magie.</p>
-</header>
+    <!-- HEADER -->
 
-<nav>
-    <a href="../index.html">Startseite</a>
-    <a href="../gedichte.html">Gedichte</a>
-    <a href="../geschichten.html">Geschichten</a>
-    <a href="../gedanken.html">Gedanken</a>
-    <a href="../galerie.html">Galerie</a>
-    <a href="../index.html#kontakt">Kontakt</a>
-</nav>
+    <header>
 
-<main>
+        <h1 class="kuenstlername">
+            Heribert
+        </h1>
 
-    <figure class="kunstwerk">
-        <img src="millais-krone-der-liebe.jpg" alt="Die Krone der Liebe von John Everett Millais">
-        <figcaption>
-            „Die Krone der Liebe“ (1874) von John Everett Millais
-        </figcaption>
-    </figure>
+        <p class="untertitel">
+            POESIE
+        </p>
 
-    <div class="titelbereich">
-        <h2>Die Krone der Liebe</h2>
-        <p class="untertitel">Ein Gedicht von Heribert</p>
-    </div>
+        <p class="leitspruch">
+            Bleibt bei der Wahrheit<br>
+            und in der Magie.
+        </p>
 
-    <article class="gedicht">
+    </header>
 
-        <p>Das Herz brennt,<br>
-        bis in die Weiten untergehender Sonnen.<br>
-        Es hört nicht auf,<br>
-        es schlägt immerfort,<br>
-        pulsierend und ungebändigt.</p>
 
-        <p>Niemand geht mehr,<br>
-        niemand hört mehr.<br>
-        Doch sie, sie ist noch da,<br>
-        unerschrocken, frei<br>
-        und ewig schön.</p>
+    <!-- NAVIGATION -->
 
-        <p>Das schönste aller Herzen<br>
-        trägt mein eigenes Herz,<br>
-        auf ewig in Magie gebannt.</p>
+    <nav aria-label="Hauptnavigation">
 
-        <p>So trage ich ihre Herzen<br>
-        bis in die Weiten der Ewigkeit,<br>
-        auch wenn sie mir<br>
-        langsam und wunderschön<br>
-        mein eigenes Herz nehmen.</p>
+        <a href="../index.html">Startseite</a>
 
-        <div class="widmung">
-            <p>Für die, die mein Herz brennen lassen.</p>
-        </div>
+        <a href="../gedichte.html">Gedichte</a>
 
-    </article>
+        <a href="../geschichten.html">Geschichten</a>
 
-    <div class="zurueck">
-        <a href="../gedichte.html">← Zurück zu den Gedichten</a>
-    </div>
+        <a href="../gedanken.html">Gedanken</a>
 
-</main>
+        <a href="../galerie.html">Galerie</a>
 
-<footer>
-    <p>© Heribert Poesie</p>
-    <a href="../impressum.html">Impressum</a>
-    <a href="../datenschutz.html">Datenschutz</a>
-</footer>
+        <a href="../index.html#ueber">Über mich</a>
+
+        <a href="../index.html#kontakt">Kontakt</a>
+
+    </nav>
+
+
+    <!-- HAUPTINHALT -->
+
+    <main>
+
+        <section>
+
+            <h2 class="gedicht-titel">
+                Das Herz brennt
+            </h2>
+
+            <p class="gedicht-verfasser">
+                Von Heribert
+            </p>
+
+            <!-- BILD OBEN -->
+            <img src="millais-krone-der-liebe.jpg"
+                 alt="John Everett Millais: Die Krone der Liebe"
+                 class="gedicht-bild">
+
+            <p class="gedicht-bild-beschreibung">
+                John Everett Millais: „Die Krone der Liebe“
+            </p>
+
+            <div class="gedicht">
+Das Herz brennt,
+bis in die Weiten untergehender Sonnen.
+Es hört nicht auf,
+es schlägt immerfort,
+pulsierend und ungebändigt.
+
+Niemand geht mehr,
+niemand hört mehr.
+Doch sie, sie ist noch da,
+unerschrocken, frei
+und ewig schön.
+
+Das schönste aller Herzen
+trägt mein eigenes Herz,
+auf ewig in Magie gebannt.
+
+So trage ich ihre Herzen
+bis in die Weiten der Ewigkeit,
+auch wenn sie mir
+langsam und wunderschön
+mein eigenes Herz nehmen.
+            </div>
+
+            <a class="zurueck"
+               href="../gedichte.html">
+                &larr; Zurück zum Gedichtarchiv
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 Heribert Poesie
+        </p>
+
+        <p>
+
+            <a href="../impressum.html">
+                Impressum
+            </a>
+
+            |
+
+            <a href="../datenschutz.html">
+                Datenschutz
+            </a>
+
+        </p>
+
+        <p>
+            www.heribert-poesie.de
+        </p>
+
+    </footer>
 
 </body>
 </html>

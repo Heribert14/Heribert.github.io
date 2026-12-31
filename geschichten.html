@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gedanken | Heribert Poesie</title>
-<meta name="description" content="Gedanken – Heribert Poesie. Gedanken, Betrachtungen und persönliche Erkenntnisse.">
+<title>Geschichten | Heribert Poesie</title>
+<meta name="description" content="Geschichten – Heribert Poesie. Gedichte, Geschichten und Gedanken.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -90,7 +90,7 @@ section, .inhalt {
     box-shadow: 0 2px 8px rgba(0,0,0,.06);
 }
 
-/* Überschrift in Schönschrift */
+/* Zentrierte Überschrift in Schönschrift */
 section h2 {
     text-align: center;
     font-family: "Parisienne", cursive;
@@ -102,11 +102,11 @@ section h2 {
     margin-bottom: 20px;
 }
 
-/* Beschreibung in Schönschrift */
+/* Zentrierte Beschreibung */
 section > p:first-of-type {
     text-align: center;
-    font-family: "Parisienne", cursive;
-    font-size: 27px;
+    font-style: italic;
+    font-size: 18px;
     color: #765c40;
     margin: 20px 0 35px;
 }
@@ -143,6 +143,14 @@ h3 {
     white-space: pre-line;
 }
 
+.gedicht {
+    font-style: italic;
+    text-align: center;
+    white-space: pre-line;
+    line-height: 2.1;
+    margin: 30px auto;
+}
+
 footer {
     text-align: center;
     margin-top: 45px;
@@ -175,10 +183,6 @@ footer a {
 
     section h2 {
         font-size: 40px;
-    }
-
-    section > p:first-of-type {
-        font-size: 24px;
     }
 
     nav {
@@ -218,11 +222,67 @@ footer a {
 <main>
 <section>
 
-    <h2>Gedanken</h2>
+    <h2>Geschichten</h2>
 
-    <p>Gedanken zwischen Wahrheit, Gefühl und Erkenntnis.</p>
+    <p>
+        Erzählungen über Begegnungen, Schönheit und die Geheimnisse des Lebens.
+    </p>
 
-    <!-- Hier deine Gedanken-Beiträge einfügen -->
+    <article class="eintrag">
+        <h3>
+            <a href="geschichten/die-goldenen-augen.html">
+                Das Fräulein mit den goldenen Augen
+            </a>
+        </h3>
+        <p>Eine Erzählung über zwei verschiedene Herzen.</p>
+        <p>
+            <a class="zurueck" href="geschichten/die-goldenen-augen.html">
+                Zum Werk &rarr;
+            </a>
+        </p>
+    </article>
+
+    <article class="eintrag">
+        <h3>
+            <a href="geschichten/die-blauen-augen.html">
+                Das Fräulein mit den blauen Augen
+            </a>
+        </h3>
+        <p>Eine Erzählung über Begegnung und Erinnerung.</p>
+        <p>
+            <a class="zurueck" href="geschichten/die-blauen-augen.html">
+                Zum Werk &rarr;
+            </a>
+        </p>
+    </article>
+
+    <article class="eintrag">
+        <h3>
+            <a href="geschichten/die-braunen-augen.html">
+                Das Fräulein mit den braunen Augen
+            </a>
+        </h3>
+        <p>Eine Erzählung von der Liebe auf den ersten Blick. (In Arbeit)</p>
+        <p>
+            <a class="zurueck" href="geschichten/die-braunen-augen.html">
+                Zum Werk &rarr;
+            </a>
+        </p>
+    </article>
+
+    <article class="eintrag">
+        <h3>
+            <a href="geschichten/das-fraeulein-mit-den-strassenkoeterblonden-haaren.html">
+                Das Fräulein mit den straßenköterblonden Haaren
+            </a>
+        </h3>
+        <p>Eine Erzählung über die Hölle und den Himmel auf Erden. (In Arbeit)</p>
+        <p>
+            <a class="zurueck" href="geschichten/das-fraeulein-mit-den-strassenkoeterblonden-haaren.html">
+                Zum Werk &rarr;
+            </a>
+        </p>
+    </article>
 
     <p>
         <a class="zurueck" href="../index.html">
@@ -244,3 +304,4 @@ footer a {
 
 </body>
 </html>
+

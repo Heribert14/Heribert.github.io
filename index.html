@@ -1,671 +1,332 @@
 <!DOCTYPE html>
 <html lang="de">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Heribert Poesie | Dichterarchiv</title>
+    <meta name="description" content="Heribert Poesie – Gedichte, Geschichten, Philosophie und Kunst.">
 
-    <meta name="description"
-          content="Heribert Poesie – Gedichte, Geschichten,
-          Philosophie und Kunst.">
-
-    <!-- Kalligrafieschrift -->
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
-
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap"
-          rel="stylesheet">
-
-    <!-- Widmungsschrift -->
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&display=swap"
-          rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
     <style>
-
-        /* Allgemeine Gestaltung */
-
-        * {
-            box-sizing: border-box;
+        :root {
+            --bg: #f7f3ee;
+            --card: #ffffff;
+            --text: #2c241c;
+            --muted: #6b5e52;
+            --accent: #6b4e2e;
+            --accent-light: #8b6b48;
+            --border: #e4d8cc;
+            --shadow: 0 4px 20px rgba(0,0,0,0.06);
         }
 
-        html {
-            scroll-behavior: smooth;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
 
         body {
-            font-family: Georgia, "Times New Roman", serif;
-            max-width: 1000px;
+            font-family: "Libre Baskerville", Georgia, serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.75;
+            max-width: 980px;
             margin: 0 auto;
-            padding: 20px;
-            line-height: 1.8;
-            background: #f8f5f0;
-            color: #333333;
+            padding: 30px 20px 60px;
         }
-
-
-        /* Kopfbereich */
 
         header {
             text-align: center;
-            padding: 70px 20px 50px;
+            padding: 60px 20px 40px;
         }
 
-        .header-bild {
-            display: block;
-            margin: 0 auto 25px auto;
-            width: 180px;
-            height: 180px;
+        .portrait {
+            width: 160px;
+            height: 160px;
             object-fit: cover;
             border-radius: 50%;
-            border: 4px solid #d9cbb8;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+            border: 5px solid #e8ddd0;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
         }
 
-        .kuenstlername {
+        .name {
             font-family: "Parisienne", cursive;
-            font-size: 100px;
-            font-weight: normal;
-            color: #6b4e2e;
-            line-height: 1.3;
-            margin: 0;
+            font-size: clamp(72px, 12vw, 110px);
+            font-weight: 400;
+            color: var(--accent);
+            line-height: 1;
+            margin-bottom: 8px;
         }
 
-        .untertitel {
-            font-family: Georgia, serif;
-            font-size: 22px;
-            letter-spacing: 8px;
-            color: #59432d;
-            margin-top: 0;
+        .subtitle {
+            font-size: 1.1rem;
+            letter-spacing: 0.5em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            margin-bottom: 25px;
         }
 
-        .leitspruch {
+        .motto {
             font-style: italic;
-            font-size: 19px;
-            color: #765c40;
-            margin-top: 30px;
+            font-size: 1.15rem;
+            color: var(--muted);
+            max-width: 420px;
+            margin: 0 auto;
         }
-
-
-        /* Navigation */
 
         nav {
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
-            gap: 12px 25px;
-            padding: 20px 0;
-            margin-bottom: 40px;
-            border-top: 1px solid #d9cbb8;
-            border-bottom: 1px solid #d9cbb8;
+            gap: 8px 28px;
+            padding: 18px 0;
+            margin: 40px 0 50px;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
         }
 
         nav a {
+            color: var(--accent);
             text-decoration: none;
-            color: #6b4e2e;
-            font-size: 17px;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+            transition: color 0.2s;
         }
 
         nav a:hover {
-            color: #a17642;
-            text-decoration: underline;
+            color: var(--accent-light);
         }
 
-
-        /* Inhaltsbereiche */
-
         section {
-            background: white;
-            padding: 35px;
-            margin: 25px 0;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            background: var(--card);
+            padding: 40px 36px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
         }
 
         h2 {
-            color: #59432d;
-            font-size: 26px;
-            font-weight: normal;
-            border-bottom: 1px solid #e5dbce;
-            padding-bottom: 12px;
+            font-family: "Cormorant Garamond", serif;
+            font-size: 2.1rem;
+            font-weight: 500;
+            color: var(--accent);
+            margin-bottom: 18px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border);
         }
 
         h3 {
-            color: #59432d;
-            font-weight: normal;
+            font-family: "Cormorant Garamond", serif;
+            font-size: 1.45rem;
+            font-weight: 500;
+            margin-bottom: 6px;
         }
 
-        p {
-            margin-bottom: 18px;
-        }
+        p { margin-bottom: 1.1em; }
 
-
-        /* Archiv */
-
-        .archiv-eintrag {
-            padding: 15px 0;
-            border-bottom: 1px solid #eee8df;
-        }
-
-        .archiv-eintrag:last-child {
-            border-bottom: none;
-        }
-
-        .archiv-eintrag a {
-            color: #76512e;
-            text-decoration: none;
-        }
-
-        .archiv-eintrag a:hover {
-            text-decoration: underline;
-        }
-
-        .weiterlesen {
-            color: #76512e;
-            text-decoration: none;
-        }
-
-        .weiterlesen:hover {
-            text-decoration: underline;
-        }
-
-
-        /* Gedichte */
-
-        .gedicht {
-            font-style: italic;
-            white-space: pre-line;
-            text-align: center;
-            margin: 30px auto;
-            line-height: 2;
-        }
-
-
-        /* Bilder */
-
-        .kunstbild {
-            max-width: 100%;
-            height: auto;
-            border-radius: 5px;
-            display: block;
-            margin: 20px auto;
-        }
-
-        .bildbeschreibung {
-            text-align: center;
-            font-style: italic;
-            color: #777;
-        }
-
-
-        /* Widmung */
-
-        .widmung {
-            max-width: 720px;
-            margin: 35px auto;
-            padding: 28px 20px;
-            text-align: center;
+        .poem {
             font-family: "Cormorant Garamond", Georgia, serif;
             font-style: italic;
             font-size: 1.35rem;
-            line-height: 1.8;
-            color: #6b4e2e;
-            border-top: 1px solid #d9cbb8;
-            border-bottom: 1px solid #d9cbb8;
+            line-height: 1.85;
+            text-align: center;
+            max-width: 640px;
+            margin: 40px auto;
+            padding: 32px 20px;
+            color: var(--accent);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
         }
 
-        .widmung p {
-            margin: 0;
+        .poem .title {
+            display: block;
+            font-style: normal;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            margin-bottom: 1.4em;
+            text-transform: uppercase;
         }
 
+        .poem .attribution {
+            display: block;
+            margin-top: 1.6em;
+            font-size: 0.95rem;
+            font-style: normal;
+            letter-spacing: 0.5px;
+        }
 
-        /* Kontakt */
+        .archive-item {
+            padding: 18px 0;
+            border-bottom: 1px solid #f0e8e0;
+        }
 
-        #kontakt a {
-            color: #76512e;
+        .archive-item:last-child { border-bottom: none; }
+
+        .archive-item a {
+            color: var(--accent);
             text-decoration: none;
-            overflow-wrap: anywhere;
         }
 
-        #kontakt a:hover {
-            text-decoration: underline;
+        .archive-item a:hover { text-decoration: underline; }
+
+        .more {
+            display: inline-block;
+            margin-top: 16px;
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 0.95rem;
         }
 
+        .more:hover { text-decoration: underline; }
 
-        /* Footer */
+        .contact a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .contact a:hover { text-decoration: underline; }
 
         footer {
             text-align: center;
-            margin-top: 45px;
-            padding: 25px 10px;
-            border-top: 1px solid #d9cbb8;
-            color: #777;
-            font-size: 14px;
+            margin-top: 50px;
+            padding-top: 25px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.9rem;
         }
 
         footer a {
-            color: #6b4e2e;
+            color: var(--accent);
             text-decoration: none;
-            margin: 0 8px;
+            margin: 0 10px;
         }
 
-        footer a:hover {
-            text-decoration: underline;
+        @media (max-width: 640px) {
+            body { padding: 20px 14px 40px; }
+            section { padding: 28px 20px; }
+            .name { font-size: 68px; }
+            .subtitle { letter-spacing: 0.35em; font-size: 0.95rem; }
+            .poem { font-size: 1.2rem; padding: 24px 12px; }
         }
-
-
-        /* Smartphone */
-
-        @media (max-width: 600px) {
-
-            body {
-                padding: 12px;
-            }
-
-            header {
-                padding: 40px 10px;
-            }
-
-            .header-bild {
-                width: 130px;
-                height: 130px;
-            }
-
-            .kuenstlername {
-                font-size: 72px;
-            }
-
-            .untertitel {
-                font-size: 17px;
-                letter-spacing: 5px;
-            }
-
-            section {
-                padding: 22px;
-            }
-
-            nav {
-                gap: 12px 18px;
-            }
-
-            nav a {
-                font-size: 15px;
-            }
-
-            .widmung {
-                font-size: 1.15rem;
-                padding: 22px 12px;
-            }
-
-        }
-
     </style>
-
 </head>
-
-
 <body>
 
-    <!-- HEADER -->
-
     <header>
-
-        <img src="portrait.jpg"
-             alt="Porträt von Heribert"
-             class="header-bild">
-
-        <h1 class="kuenstlername">
-            Heribert
-        </h1>
-
-        <p class="untertitel">
-            POESIE
-        </p>
-
-        <p class="leitspruch">
-            Bleibt bei der Wahrheit<br>
-            und in der Magie.
-        </p>
-
+        <img src="portrait.jpg" alt="Porträt von Heribert" class="portrait">
+        <h1 class="name">Heribert</h1>
+        <p class="subtitle">Poesie</p>
+        <p class="motto">Bleibt bei der Wahrheit<br>und in der Magie.</p>
     </header>
 
-
-    <!-- NAVIGATION -->
-
     <nav aria-label="Hauptnavigation">
-
         <a href="index.html">Startseite</a>
-
         <a href="gedichte.html">Gedichte</a>
-
         <a href="geschichten.html">Geschichten</a>
-
         <a href="gedanken.html">Gedanken</a>
-
         <a href="galerie.html">Galerie</a>
-
         <a href="#ueber">Über mich</a>
-
         <a href="#kontakt">Kontakt</a>
-
     </nav>
 
-
-    <!-- HAUPTINHALT -->
-
     <main>
-
-
-        <!-- WILLKOMMEN -->
-
         <section id="willkommen">
-
             <h2>Willkommen</h2>
+            <p>Willkommen im Dichterarchiv von Heribert.</p>
+            <p>Hier finden sich Gedichte, Geschichten und Gedanken über das Leben, die Liebe, die Freiheit und das Sein. Ein Ort für Worte, Träume und die unerschöpfliche Kraft der Fantasie.</p>
 
-            <p>
-                Willkommen im Dichterarchiv
-                von Heribert.
-            </p>
+            <div class="poem">
+                <span class="title">Muse</span>
+                Wie die guten Sterne
+                seid ihr alle
+                langsam und ruhig
+                verschwunden.
 
-            <p>
-                Hier finden sich Gedichte,
-                Geschichten und Gedanken
-                über das Leben, die Liebe,
-                die Freiheit und das Sein.
-            </p>
+                Als ob das höchste Feuer
+                nur langsam kam
+                und noch viel langsamer ging.
 
-            <p>
-                Ein Ort für Worte, Träume
-                und die unerschöpfliche
-                Kraft der Fantasie.
-            </p>
+                Keine Liebe mehr,
+                keine Hoffnung
+                auf das weiße Schloss.
 
+                Ewig verschlossen,
+                wie Ruinen im Felde,
+                ohne neues Tageslicht.
+
+                Doch wie ein Betrunkener
+                sehe ich
+                eure schönsten Augen.
+
+                Und wie ein Betrunkener
+                spreche ich nach wie vor,
+                wie ein Verliebter,
+                eure Schönheit nach
+
+                <span class="attribution">Eine Widmung an alle meine Musen<br>Eine Dichtung von ᚺᛖᚱᛁᛒᛖᚱᛏ</span>
+            </div>
         </section>
-
-
-        <!-- ÜBER MICH -->
 
         <section id="ueber">
-
             <h2>Über mich</h2>
-
-            <p>
-                Ich bin ein Mann, der Erfüllung
-                in Kunst, Frauen und Poesie findet.
-            </p>
-
-            <p>
-                Ich bin einzig und allein
-                der Wahrheit und meinem
-                eigenen Sinn verpflichtet.
-            </p>
-
-            <p>
-                Als Poet sehe ich meine Aufgabe darin,
-                mein Sein mit der Welt zu teilen und
-                alles zu beschreiben, was dazwischenliegt
-                und danach kommt.
-            </p>
-
+            <p>Ich bin ein Mann, der Erfüllung in Kunst, Frauen und Poesie findet.</p>
+            <p>Ich bin einzig und allein der Wahrheit und meinem eigenen Sinn verpflichtet.</p>
+            <p>Als Poet sehe ich meine Aufgabe darin, mein Sein mit der Welt zu teilen und alles zu beschreiben, was dazwischenliegt und danach kommt.</p>
         </section>
-
-
-        <!-- GEDICHTARCHIV -->
 
         <section id="gedichte">
-
             <h2>Aus dem Gedichtarchiv</h2>
+            <p>Eine Sammlung meiner poetischen Werke.</p>
 
-            <p>
-                Eine Sammlung meiner
-                poetischen Werke.
-            </p>
+            <article class="archive-item">
+                <h3><a href="gedichte/die-unsichtbaren.html">Die Unsichtbaren</a></h3>
+                <p>Über den Willen, die Träume und das Streben nach dem Unerreichbaren.</p>
+            </article>
 
+            <article class="archive-item">
+                <h3><a href="gedichte/das-herz-brennt.html">Das Herz brennt</a></h3>
+                <p>Über die ungebändigte Kraft des Herzens.</p>
+            </article>
 
-            <div class="archiv-eintrag">
-
-                <h3>
-                    <a href="gedichte/die-unsichtbaren.html">
-                        Die Unsichtbaren
-                    </a>
-                </h3>
-
-                <p>
-                    Über den Willen, die Träume
-                    und das Streben nach dem
-                    Unerreichbaren.
-                </p>
-
-            </div>
-
-
-            <div class="archiv-eintrag">
-
-                <h3>
-                    <a href="gedichte/das-herz-brennt.html">
-                        Das Herz brennt
-                    </a>
-                </h3>
-
-                <p>
-                    Über die ungebändigte Kraft
-                    des Herzens.
-                </p>
-
-            </div>
-
-
-            <p>
-                <a class="weiterlesen"
-                   href="gedichte.html">
-
-                    Zum vollständigen Gedichtarchiv &rarr;
-
-                </a>
-            </p>
-
+            <a class="more" href="gedichte.html">Zum vollständigen Gedichtarchiv →</a>
         </section>
-
-
-        <!-- GESCHICHTEN -->
 
         <section id="geschichten">
-
             <h2>Geschichten</h2>
-
-            <p>
-                Erzählungen über Begegnungen,
-                Schönheit und die Geheimnisse
-                des Lebens.
-            </p>
-
-            <div class="widmung">
-
-                <p>
-Wie die guten Sterne
-seid ihr alle
-langsam und ruhig
-verschwunden.
-
-Als ob das höchste Feuer
-nur langsam kam
-und noch viel langsamer ging.
-
-Keine Liebe mehr,
-keine Hoffnung
-auf das weiße Schloss.
-
-Ewig verschlossen,
-wie Ruinen im Felde,
-ohne neues Tageslicht.
-
-Doch wie ein Betrunkener
-sehe ich
-eure schönsten Augen.
-
-Und wie ein Betrunkener
-spreche ich nach wie vor,
-wie ein Verliebter,
-eure Schönheit nach
-                </p>
-
-            </div>
-
-            <p>
-                <a class="weiterlesen"
-                   href="geschichten.html">
-
-                    Alle Geschichten entdecken &rarr;
-
-                </a>
-            </p>
-
+            <p>Erzählungen über Begegnungen, Schönheit und die Geheimnisse des Lebens.</p>
+            <a class="more" href="geschichten.html">Alle Geschichten entdecken →</a>
         </section>
-
-
-        <!-- PHILOSOPHIE -->
 
         <section id="gedanken">
-
             <h2>Gedanken und Philosophie</h2>
-
-            <p>
-                Gedanken über Wahrheit,
-                Freiheit, Liebe und
-                die menschliche Natur.
-            </p>
-
-            <p>
-                Hier finden persönliche
-                Betrachtungen und philosophische
-                Abhandlungen ihren Platz.
-            </p>
-
-            <p>
-                <a class="weiterlesen"
-                   href="gedanken.html">
-
-                    Zu meinen Gedanken &rarr;
-
-                </a>
-            </p>
-
+            <p>Gedanken über Wahrheit, Freiheit, Liebe und die menschliche Natur. Hier finden persönliche Betrachtungen und philosophische Abhandlungen ihren Platz.</p>
+            <a class="more" href="gedanken.html">Zu meinen Gedanken →</a>
         </section>
-
-
-        <!-- GALERIE -->
 
         <section id="galerie">
-
             <h2>Kunst und Illustrationen</h2>
-
-            <p>
-                Neben der Poesie finden hier
-                auch Zeichnungen, Gemälde
-                und andere künstlerische
-                Werke ihren Platz.
-            </p>
-
-            <!-- Beispiel für ein späteres Bild:
-
-            <a href="bilder/ritter.jpg"
-               target="_blank"
-               rel="noopener noreferrer">
-
-                <img
-                    src="bilder/ritter.jpg"
-                    alt="Ein Ritter reitet in die Dunkelheit"
-                    class="kunstbild">
-
-            </a>
-
-            -->
-
-            <p>
-                <a class="weiterlesen"
-                   href="galerie.html">
-
-                    Zur Galerie &rarr;
-
-                </a>
-            </p>
-
+            <p>Neben der Poesie finden hier auch Zeichnungen, Gemälde und andere künstlerische Werke ihren Platz.</p>
+            <a class="more" href="galerie.html">Zur Galerie →</a>
         </section>
 
-
-        <!-- KONTAKT -->
-
-        <section id="kontakt">
-
+        <section id="kontakt" class="contact">
             <h2>Kontakt</h2>
-
-            <p>
-                Für Fragen, Anregungen
-                oder einen Gedankenaustausch:
-            </p>
-
-            <p>
-                <a href="mailto:Wellenreiter14@protonmail.de">
-                    E-Mail Wellenreiter14@protonmail.de
-                </a>
-            </p>
-
-            <p>
-                <a href="https://www.instagram.com/_heribert_/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Instagram – Heribert
-                </a>
-            </p>
-
-            <p>
-                <a href="https://t.me/Lyrische_Poesie"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Telegram – Lyrische Poesie
-                </a>
-            </p>
-
+            <p>Für Fragen, Anregungen oder einen Gedankenaustausch:</p>
+            <p><a href="mailto:Wellenreiter14@protonmail.de">Wellenreiter14@protonmail.de</a></p>
+            <p><a href="https://www.instagram.com/_heribert_/" target="_blank" rel="noopener noreferrer">Instagram – Heribert</a></p>
+            <p><a href="https://t.me/Lyrische_Poesie" target="_blank" rel="noopener noreferrer">Telegram – Lyrische Poesie</a></p>
         </section>
-
-
     </main>
 
-
-    <!-- FOOTER -->
-
     <footer>
-
+        <p>&copy; 2026 Heribert Poesie</p>
         <p>
-            &copy; 2026 Heribert Poesie
+            <a href="impressum.html">Impressum</a>
+            <a href="datenschutz.html">Datenschutz</a>
         </p>
-
-        <p>
-
-            <a href="impressum.html">
-                Impressum
-            </a>
-
-            |
-
-            <a href="datenschutz.html">
-                Datenschutz
-            </a>
-
-        </p>
-
-        <p>
-            www.heribert-poesie.de
-        </p>
-
+        <p>www.heribert-poesie.de</p>
     </footer>
-
 
 </body>
 </html>

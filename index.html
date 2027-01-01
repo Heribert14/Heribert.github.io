@@ -37,17 +37,25 @@
 
         header {
             text-align: center;
-            padding: 60px 20px 40px;
+            padding: 50px 20px 30px;
         }
 
         .portrait {
-            width: 160px;
-            height: 160px;
+            width: 190px;
+            height: 190px;
             object-fit: cover;
+            object-position: center 30%;
             border-radius: 50%;
-            border: 5px solid #e8ddd0;
-            box-shadow: var(--shadow);
-            margin-bottom: 20px;
+            border: 6px solid #f0e6d8;
+            box-shadow: 
+                0 0 0 1px rgba(107, 78, 46, 0.15),
+                0 8px 28px rgba(0, 0, 0, 0.12);
+            margin-bottom: 22px;
+            transition: transform 0.3s ease;
+        }
+
+        .portrait:hover {
+            transform: scale(1.03);
         }
 
         .name {
@@ -208,6 +216,10 @@
             .name { font-size: 68px; }
             .subtitle { letter-spacing: 0.35em; font-size: 0.95rem; }
             .poem { font-size: 1.2rem; padding: 24px 12px; }
+            .portrait {
+                width: 150px;
+                height: 150px;
+            }
         }
     </style>
 </head>
